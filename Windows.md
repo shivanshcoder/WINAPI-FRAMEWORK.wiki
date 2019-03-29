@@ -16,10 +16,10 @@ This is the most Basic Type of Window with just a corresponding Window Handle(HW
 
 ### CustomWindows
 *  Should Inherit from Himani::HCustomWindow
-*  Should Define Class Properties using CLASS_ALL_PROPERTIES or CLASS_PROPERTIES
+*  Should Define Class Properties using `CLASS_ALL_PROPERTIES or CLASS_PROPERTIES`
 *  Should Create Window by calling CreateWin function in the Class Constructor
 *  Should Declare Message Map using MACROS
-     DECLARE_MESSAGE_MAP, MESSAGE_MAP_BEGIN, MESSAGE_MAP_END, MESSAGE_MAP_ENTRY, etc
+     `DECLARE_MESSAGE_MAP, MESSAGE_MAP_BEGIN, MESSAGE_MAP_END, MESSAGE_MAP_ENTRY, etc`
 
 
 
