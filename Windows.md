@@ -1,10 +1,19 @@
 # Windows
 
-## Basic Concept and working of Framework Windows
+## Basic Concept and Window Classes
 
-### **Himani::HWindow**
+#### **Himani::HWindow**
     Inherits from: HHandleWrapperBaseClass<T> 
 This is the most Basic Type of Window with just a corresponding Window Handle(HWND). Has Wrapper functions for hiding the raw Handle behind.
+
+#### **Himani::HCustomWindow**
+    Inherits from Himani::HWindow, Himani::HWindowProc
+This is the Simple Window with an associated Windows Procedure for each instance of Window. This enables WinProcs be associated with one of the class Instances. Automatically registers a class according to properties specified using Class Property MACROS
+
+#### **Himani::HPredefinedWindow**
+    Inherits from Himani::HWindow, Himani::HWindowProc
+This class is used to make Class which override the predefined Window Classes such as static, scrollbar, etc.
+
 
 ## Types of Windows Supported by Framework
 1. PredefinedWindows (Provided by Framework)
